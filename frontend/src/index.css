@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply bg-slate-950 text-slate-100;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+/* Scrollbar Styling for Live Logs Panel */
+.live-logs-panel {
+  /* Dono directions mein scroll enable rakhne k liye */
+  overflow-x: auto;
+  overflow-y: auto;
+  /* Firefox k liye (thin scrollbar) */
+  scrollbar-width: thin;
+  scrollbar-color: #0284c7 #1a1a2e00; /* Thumb color and Track color */
+}
+/* Chrome, Edge, and Safari k liye */
+.live-logs-panel::-webkit-scrollbar {
+  width: 6px; /* Vertical scrollbar ki width */
+  height: 6px; /* Horizontal scrollbar ki height */
+}
+/* Track (Background) */
+.live-logs-panel::-webkit-scrollbar-track {
+  background: #0f172a; /* Dark background matching your theme */
+  border-radius: 10px;
+}
+/* Handle (Scroll thumb) */
+.live-logs-panel::-webkit-scrollbar-thumb {
+  background: #560ce3; /* Aapka premium purple color */
+  border-radius: 10px;
+  transition: background 0.3s ease;
+}
+/* Handle on hover */
+.live-logs-panel::-webkit-scrollbar-thumb:hover {
+  background: #7c3aed; /* Thora light purple hover pr */
+}
+/* Corner (Jahan X aur Y scrollbar miltay hain) */
+.live-logs-panel::-webkit-scrollbar-corner {
+  background: #0f172a;
+}

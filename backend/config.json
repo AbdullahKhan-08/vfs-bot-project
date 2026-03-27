@@ -1,0 +1,14 @@
+{
+  "proxy_url": "",
+  "proxiesText": "",
+  "vfsEmail": "natanielduca3@outlook.com",
+  "vfsPassword": "Nataniel#3",
+  "captchaProvider": "capsolver",
+  "captchaApiKey": "",
+  "capSolverApiKey": "CAP-28F23CACBFC1002F8FE2B40041AF3160",
+  "telegramBotToken": "7820493510:AAH8zP_X9L_V-R0kQ-J3mZ4t8N2Y5X6z",
+  "telegramChatId": "6293847501",
+  "telegramProxyUrl": "",
+  "refreshInterval": 15,
+  "destination_country": "BRAZIL"
+}

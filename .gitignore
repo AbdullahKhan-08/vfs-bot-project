@@ -1,0 +1,16 @@
+backend/.env
+vfs_profile/
+node_modules/
+latest_logs/
+logs.txt
+downloaded_files/
+.DS_Store
+*.log
+__pycache__/
+.vscode/
+.idea/
+local_mongo/
+vfs_profile
+local_mongo
+**/vfs_profile/**
+**/local_mongo/**
